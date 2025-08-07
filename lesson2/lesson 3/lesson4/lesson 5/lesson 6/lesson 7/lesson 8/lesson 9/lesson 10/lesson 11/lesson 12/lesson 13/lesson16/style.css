@@ -1,0 +1,61 @@
+#root {
+    margin: 50px auto;
+    width: 1000px;
+}
+
+.users_wrapper {
+    display: flex;
+    justify-content: start;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.user_info {
+    width: 300px;
+    height: 350px;
+    background-color: lightcyan;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.user_title {
+    text-align: center;
+}
+
+.user_descriptin {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.wrapper_items {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 200px;
+}
+
+.item {
+    width: 100px;
+    height: 180px;
+    border-radius: 18px;
+    background-color: lightcoral;
+}
+
+#btn {
+    padding: 10px 15px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+
+.dark {
+    background-color: #2b2b2b;
+    color: rgb(0, 0, 0);
+}
+
+.light {
+    background-color: aliceblue;
+    color: black;
+}

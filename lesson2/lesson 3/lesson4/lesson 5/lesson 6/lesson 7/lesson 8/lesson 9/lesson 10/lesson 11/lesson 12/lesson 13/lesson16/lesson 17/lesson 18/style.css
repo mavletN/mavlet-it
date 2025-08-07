@@ -1,0 +1,15 @@
+.conteiner{
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    flex-direction: column;
+    margin-top: 50px;
+    gap: 20px;
+}
+button{
+    background-color: blue;
+    padding: 20px;
+    border-radius: 14px;
+    color: white;
+    
+}
